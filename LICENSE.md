@@ -1,4 +1,4 @@
-
+Experience jujutsu infinite like never before with jujutsu infinite Scripts secret, the #1 Script. Includes auto-sell and silent aim for unbeatable
 
 
 
